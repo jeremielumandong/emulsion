@@ -44,7 +44,7 @@ parking_lot = "0.12"
 crossbeam-channel = "0.5"
 rayon = "1"
 smallvec = "1"
-glam = "0.33"
+glam = "0.34"
 
 # assistant
 async-channel = "2"
