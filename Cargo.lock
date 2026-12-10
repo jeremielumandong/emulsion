@@ -2245,7 +2245,7 @@ dependencies = [
  "base64 0.23.1",
  "emulsion-core",
  "emulsion-raster",
- "glam 0.33.7",
+ "glam 0.34.3",
  "image",
  "ndarray",
  "ort",
@@ -2342,7 +2342,7 @@ dependencies = [
  "emulsion-filters",
  "emulsion-raster",
  "emulsion-scene",
- "glam 0.33.7",
+ "glam 0.34.3",
  "parking_lot",
  "rayon",
  "rstar",
@@ -2423,7 +2423,7 @@ dependencies = [
  "emulsion-scene",
  "flate2",
  "getrandom 0.3.4",
- "glam 0.33.7",
+ "glam 0.34.3",
  "html5ever 0.27.0",
  "image",
  "jxl-oxide",
@@ -2473,7 +2473,7 @@ dependencies = [
  "emulsion-recipes",
  "emulsion-scene",
  "getrandom 0.3.4",
- "glam 0.33.7",
+ "glam 0.34.3",
  "image",
  "rawler",
  "serde",
@@ -2487,7 +2487,7 @@ name = "emulsion-raster"
 version = "0.2.1"
 dependencies = [
  "anyhow",
- "glam 0.33.7",
+ "glam 0.34.3",
  "i_overlay",
  "parking_lot",
  "rayon",
@@ -2516,7 +2516,7 @@ name = "emulsion-scene"
 version = "0.2.1"
 dependencies = [
  "base64 0.23.1",
- "glam 0.33.7",
+ "glam 0.34.3",
  "image",
  "rayon",
  "serde",
@@ -2531,7 +2531,7 @@ dependencies = [
  "anyhow",
  "emulsion-core",
  "emulsion-raster",
- "glam 0.33.7",
+ "glam 0.34.3",
  "tracing",
 ]
 
@@ -2558,7 +2558,7 @@ dependencies = [
  "emulsion-scene",
  "evdev",
  "futures",
- "glam 0.33.7",
+ "glam 0.34.3",
  "gpui-kit",
  "gpui-pre",
  "gpui-pre-wgpu",
@@ -3518,9 +3518,9 @@ checksum = "f70749695b063ecbf6b62949ccccde2e733ec3ecbbd71d467dca4e5c6c97cca0"
 
 [[package]]
 name = "glam"
-version = "0.33.7"
+version = "0.34.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e762b9b188634fc508d4ec54b62ea3d352c43fd431d18d05d46f559f217f4725"
+checksum = "627003914c6057c9c8f0832ee4f870b5a4f599d0cfa83f4072675114860cd0ff"
 dependencies = [
  "serde_core",
 ]
@@ -10814,7 +10814,7 @@ dependencies = [
  "emulsion-engine",
  "emulsion-io",
  "emulsion-raster",
- "glam 0.33.7",
+ "glam 0.34.3",
  "gpui-kit",
  "gpui-pre-apple",
  "gpui-pre-wgpu",
